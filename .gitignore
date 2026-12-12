@@ -1,0 +1,34 @@
+# ---- SECRETS: never commit ----
+root.bin
+*.key
+*seal_key*
+gateway/devices/
+secrets/
+
+# ESP-IDF
+build/
+sdkconfig
+sdkconfig.old
+managed_components/
+dependencies.lock
+
+# Host tests
+host_tests/build/
+*.o
+*.a
+a.out
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Raw flash dumps (commit curated results/ only)
+*.dump
+dumps/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
